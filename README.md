@@ -96,6 +96,18 @@ A boosting-based ensemble model used to compare against Random Forest.
 
 ---
 
+## Model Comparison
+
+<p align="center">
+  <img src="doc/comparison.png" alt="Model Comparison" width="800">
+</p>
+
+<p align="center">
+  <em>Figure: Comparison of Logistic Regression, Random Forest, and Gradient Boosting performance metrics on the Titanic dataset.</em>
+</p>
+
+---
+
 # Key Findings
 
 * **Gender** was the strongest predictor of survival.
