@@ -206,6 +206,15 @@ deactivate
 
 ---
 
+# Contributors
+This project is a part of the Complex Engineering Problem (CEP) done by following 2 students of UET Lahore :
+
+| Name | GitHub | 
+|----------|--------|
+| Muhammad Waleed Akram | [@Waleed99i](https://github.com/Waleed99i) | 
+| Abdul Muiz | [@abdmz162](https://github.com/abdmz162) | `abdmz` | 
+
+
 # Final Conclusion
 
 The project demonstrates that **careful exploratory data analysis and feature understanding are often more valuable than simply increasing model complexity**. Despite the use of ensemble methods, a simple Logistic Regression model achieved performance close to more sophisticated approaches, highlighting the importance of strong features in structured tabular datasets.
